@@ -3,7 +3,9 @@
 
 Coleção de dados sobre as plantas conhecidas pelo povo bororo, seu manejo, e uso em seu território.
 
-Os dados são mantidos na plataforma [Boe Eno Moto](https://boeenomoto.terradoc.org/) (seção Etnobotânica). A fonte canônica é o arquivo [`data/ethnobotany.yaml`](https://github.com/plataformasindigenas/boeenomoto/blob/master/data/ethnobotany.yaml) do repositório [plataformasindigenas/boeenomoto](https://github.com/plataformasindigenas/boeenomoto); este repositório guarda uma cópia desses dados.
+Para acessar o banco de dados, acesse: [Etnobotânica Bororo](https://boeenomoto.terradoc.org/pt/ethnobotany.html).
+
+Os dados são mantidos na plataforma [Boe Eno Moto](https://boeenomoto.terradoc.org/). A fonte canônica é o arquivo [`data/ethnobotany.yaml`](https://github.com/plataformasindigenas/boeenomoto/blob/master/data/ethnobotany.yaml) do repositório [plataformasindigenas/boeenomoto](https://github.com/plataformasindigenas/boeenomoto); este repositório guarda uma cópia desses dados.
 
 ## Dados
 
@@ -33,6 +35,10 @@ Cada registro inclui (quando disponível):
 
 As imagens estão em [`static/images`](https://github.com/plataformasindigenas/boeenomoto/tree/master/static/images) no repositório do Boe Eno Moto.
 
+## Livro
+
+Um livro sobre a etnobotânica bororo está em preparação. O link será adicionado aqui quando estiver disponível.
+
 ## Editor
 
 Fabrício Ferraz Gerardi
@@ -49,5 +55,5 @@ Fabrício Ferraz Gerardi
 
 ## Citar
 
-Ferraz Gerardi, Fabrício. (2024). LanguageStructure/Etnobotanica-Bororo: Versão inicial (v0.2). Zenodo. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.13953064.svg)](https://doi.org/10.5281/zenodo.13953064)
+Ferraz Gerardi, Fabrício. (2026). LanguageStructure/Etnobotanica-Bororo (v0.5). Zenodo. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.13953064.svg)](https://doi.org/10.5281/zenodo.13953064)
 
