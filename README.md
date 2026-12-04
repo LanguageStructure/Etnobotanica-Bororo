@@ -25,13 +25,12 @@ Fabrício Ferraz Gerardi
 
 ## Autores
 
-+ Aldeias: Korogedy Pary, Piebaga, Tadarimana 
++ Aldeias: Korogedu Paru, Piebaga, Tadarimana 
 + Fabrício Ferraz Gerardi
-+ Mariel Kujibo Ekureu
-+ João Vitor Aparecido Ortiz
 
 ## Colaboradores
 
++ Mariel Kujibo Ekureu
 + Pablo Rudnei Alves Joware Ereia
 
 ## Citar
