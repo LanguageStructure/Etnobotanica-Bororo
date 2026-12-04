@@ -35,6 +35,10 @@ Cada registro inclui (quando disponível):
 
 As imagens estão em [`static/images`](https://github.com/plataformasindigenas/boeenomoto/tree/master/static/images) no repositório do Boe Eno Moto.
 
+## Livro
+
+Um livro sobre a etnobotânica bororo está em preparação. O link será adicionado aqui quando estiver disponível.
+
 ## Editor
 
 Fabrício Ferraz Gerardi
