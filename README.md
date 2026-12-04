@@ -55,5 +55,5 @@ Fabrício Ferraz Gerardi
 
 ## Citar
 
-Ferraz Gerardi, Fabrício. (2024). LanguageStructure/Etnobotanica-Bororo: Versão inicial (v0.2). Zenodo. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.13953064.svg)](https://doi.org/10.5281/zenodo.13953064)
+Ferraz Gerardi, Fabrício. (2026). LanguageStructure/Etnobotanica-Bororo (v0.5). Zenodo. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.13953064.svg)](https://doi.org/10.5281/zenodo.13953064)
 
