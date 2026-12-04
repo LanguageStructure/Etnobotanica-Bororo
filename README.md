@@ -3,7 +3,9 @@
 
 Coleção de dados sobre as plantas conhecidas pelo povo bororo, seu manejo, e uso em seu território.
 
-Os dados são mantidos na plataforma [Boe Eno Moto](https://boeenomoto.terradoc.org/) (seção Etnobotânica). A fonte canônica é o arquivo [`data/ethnobotany.yaml`](https://github.com/plataformasindigenas/boeenomoto/blob/master/data/ethnobotany.yaml) do repositório [plataformasindigenas/boeenomoto](https://github.com/plataformasindigenas/boeenomoto); este repositório guarda uma cópia desses dados.
+Para acessar o banco de dados, acesse: [Etnobotânica Bororo](https://boeenomoto.terradoc.org/pt/ethnobotany.html).
+
+Os dados são mantidos na plataforma [Boe Eno Moto](https://boeenomoto.terradoc.org/). A fonte canônica é o arquivo [`data/ethnobotany.yaml`](https://github.com/plataformasindigenas/boeenomoto/blob/master/data/ethnobotany.yaml) do repositório [plataformasindigenas/boeenomoto](https://github.com/plataformasindigenas/boeenomoto); este repositório guarda uma cópia desses dados.
 
 ## Dados
 
